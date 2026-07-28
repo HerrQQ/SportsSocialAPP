@@ -1,9 +1,65 @@
-.page { padding:16px; min-height:100vh; background:#f5f5f5; }
-.card { background:#fff; border-radius:16px; padding:16px; margin-bottom:12px; }
-.title { font-size:18px; font-weight:bold; display:block; }
-.level { font-size:14px; color:#16a34a; margin:4px 0 10px; display:block; font-weight:bold; }
-.tags { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:8px; }
-.tag { font-size:12px; padding:4px 10px; background:#eff6ff; color:#3b82f6; border-radius:12px; }
-.styles-row { display:flex; gap:6px; }
-.style-tag { font-size:12px; padding:4px 10px; background:#faf5ff; color:#8b5cf6; border-radius:12px; }
-.add-btn { text-align:center; padding:14px; background:#16a34a; color:#fff; border-radius:24px; font-weight:bold; font-size:15px; margin-top:16px; }
+.page {
+    padding: 16px;
+    min-height: 100vh;
+    background: #f5f5f5;
+}
+
+.card {
+    background: #fff;
+    border-radius: 16px;
+    padding: 16px;
+    margin-bottom: 12px;
+}
+
+.title {
+    font-size: 18px;
+    font-weight: bold;
+    display: block;
+}
+
+.level {
+    font-size: 14px;
+    color: #16a34a;
+    margin: 4px 0 10px;
+    display: block;
+    font-weight: bold;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 8px;
+}
+
+.tag {
+    font-size: 12px;
+    padding: 4px 10px;
+    background: #eff6ff;
+    color: #3b82f6;
+    border-radius: 12px;
+}
+
+.styles-row {
+    display: flex;
+    gap: 6px;
+}
+
+.style-tag {
+    font-size: 12px;
+    padding: 4px 10px;
+    background: #faf5ff;
+    color: #8b5cf6;
+    border-radius: 12px;
+}
+
+.add-btn {
+    text-align: center;
+    padding: 14px;
+    background: #16a34a;
+    color: #fff;
+    border-radius: 24px;
+    font-weight: bold;
+    font-size: 15px;
+    margin-top: 16px;
+}

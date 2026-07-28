@@ -1,12 +1,81 @@
-.page { padding:16px; min-height:100vh; background:#f5f5f5; }
-.balance-card { background:linear-gradient(135deg,#16a34a,#4ade80); border-radius:20px; padding:24px; color:#fff; margin-bottom:16px; }
-.blabel { font-size:14px; opacity:.8; }
-.bnum { font-size:40px; font-weight:bold; display:block; margin:8px 0 16px; }
-.charge-btn { background:#fff; color:#16a34a; display:inline-block; padding:8px 24px; border-radius:20px; font-weight:bold; font-size:14px; }
-.card { background:#fff; border-radius:20px; padding:16px; margin-bottom:12px; }
-.card-title { font-size:18px; font-weight:bold; display:block; margin-bottom:12px; }
-.plans { display:flex; flex-direction:column; gap:10px; }
-.plan { background:#f9fafb; border-radius:12px; padding:14px; }
-.pname { font-size:15px; font-weight:bold; display:block; }
-.pprice { font-size:24px; font-weight:bold; color:#f97316; display:block; margin:4px 0; }
-.pdesc { font-size:12px; color:#999; display:block; }
+.page {
+    padding: 16px;
+    min-height: 100vh;
+    background: #f5f5f5;
+}
+
+.balance-card {
+    background: linear-gradient(135deg, #16a34a, #4ade80);
+    border-radius: 20px;
+    padding: 24px;
+    color: #fff;
+    margin-bottom: 16px;
+}
+
+.blabel {
+    font-size: 14px;
+    opacity: .8;
+}
+
+.bnum {
+    font-size: 40px;
+    font-weight: bold;
+    display: block;
+    margin: 8px 0 16px;
+}
+
+.charge-btn {
+    background: #fff;
+    color: #16a34a;
+    display: inline-block;
+    padding: 8px 24px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.card {
+    background: #fff;
+    border-radius: 20px;
+    padding: 16px;
+    margin-bottom: 12px;
+}
+
+.card-title {
+    font-size: 18px;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 12px;
+}
+
+.plans {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.plan {
+    background: #f9fafb;
+    border-radius: 12px;
+    padding: 14px;
+}
+
+.pname {
+    font-size: 15px;
+    font-weight: bold;
+    display: block;
+}
+
+.pprice {
+    font-size: 24px;
+    font-weight: bold;
+    color: #f97316;
+    display: block;
+    margin: 4px 0;
+}
+
+.pdesc {
+    font-size: 12px;
+    color: #999;
+    display: block;
+}

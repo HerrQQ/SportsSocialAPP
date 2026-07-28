@@ -1,4 +1,4 @@
 export default {
-  navigationBarTitleText: '球友+',
-  enablePullDownRefresh: true,
+    navigationBarTitleText: '球友+',
+    enablePullDownRefresh: true,
 };

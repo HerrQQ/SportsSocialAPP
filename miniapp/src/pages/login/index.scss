@@ -1,8 +1,55 @@
-.login-page { min-height:100vh; background:#fff; display:flex; flex-direction:column; }
-.header { background:linear-gradient(135deg,#16a34a,#4ade80); padding:60px 24px 40px; border-radius:0 0 40px 40px; }
-.logo { font-size:32px; color:#fff; font-weight:bold; }
-.subtitle { display:block; color:rgba(255,255,255,.7); font-size:16px; margin-top:8px; }
-.form { flex:1; padding:32px 24px; }
-.input { width:100%; padding:14px 0; font-size:17px; border-bottom:1px solid #eee; margin-bottom:16px; }
-.hint { font-size:13px; color:#999; margin-bottom:12px; display:block; }
-.btn { background:#16a34a; color:#fff; border-radius:24px; font-weight:bold; font-size:16px; border:none; margin-top:24px; }
+.login-page {
+    min-height: 100vh;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    background: linear-gradient(135deg, #16a34a, #4ade80);
+    padding: 60px 24px 40px;
+    border-radius: 0 0 40px 40px;
+}
+
+.logo {
+    font-size: 32px;
+    color: #fff;
+    font-weight: bold;
+}
+
+.subtitle {
+    display: block;
+    color: rgba(255, 255, 255, .7);
+    font-size: 16px;
+    margin-top: 8px;
+}
+
+.form {
+    flex: 1;
+    padding: 32px 24px;
+}
+
+.input {
+    width: 100%;
+    padding: 14px 0;
+    font-size: 17px;
+    border-bottom: 1px solid #eee;
+    margin-bottom: 16px;
+}
+
+.hint {
+    font-size: 13px;
+    color: #999;
+    margin-bottom: 12px;
+    display: block;
+}
+
+.btn {
+    background: #16a34a;
+    color: #fff;
+    border-radius: 24px;
+    font-weight: bold;
+    font-size: 16px;
+    border: none;
+    margin-top: 24px;
+}
