@@ -1,0 +1,1 @@
+export default { navigationBarTitleText: '钱包 & 会员' };

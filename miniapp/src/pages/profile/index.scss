@@ -1,0 +1,14 @@
+.page { min-height:100vh; background:#f5f5f5; }
+.header { background:linear-gradient(135deg,#16a34a,#4ade80); padding:40px 20px 24px; text-align:center; }
+.avatar { width:64px; height:64px; border-radius:50%; background:rgba(255,255,255,.2); display:flex; align-items:center; justify-content:center; color:#fff; font-size:28px; font-weight:bold; margin:0 auto 8px; }
+.nickname { color:#fff; font-size:20px; font-weight:bold; display:block; }
+.city { color:rgba(255,255,255,.7); font-size:14px; display:block; margin-top:4px; }
+.stats { display:flex; justify-content:center; gap:40px; margin-top:16px; }
+.stat { text-align:center; }
+.num { color:#fff; font-size:20px; font-weight:bold; display:block; }
+.lbl { color:rgba(255,255,255,.7); font-size:12px; }
+.menu-item { background:#fff; margin:0 16px 8px; border-radius:16px; padding:16px; display:flex; justify-content:space-between; align-items:center; }
+.menu-left { display:flex; align-items:center; gap:10px; font-size:15px; }
+.dot { width:8px; height:8px; border-radius:50%; }
+.menu-right { font-size:13px; color:#999; }
+.logout { margin:32px 16px; text-align:center; padding:14px; background:#fff; border-radius:16px; color:#ef4444; font-size:15px; }

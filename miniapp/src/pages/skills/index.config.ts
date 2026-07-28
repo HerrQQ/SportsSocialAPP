@@ -1,0 +1,1 @@
+export default { navigationBarTitleText: '技能标签' };

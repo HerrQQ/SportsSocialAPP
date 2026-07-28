@@ -1,0 +1,1 @@
+export default { navigationBarTitleText: '匹配消息' };
